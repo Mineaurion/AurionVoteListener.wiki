@@ -8,7 +8,6 @@
 ## Command for admin
 permission : *"listener.admin"*
 
-- `/Aurions reload` -> reload the config file
 - `/Aurions cleartotals` -> clear the database for the vote
 - `/Aurions clearqueue` -> clear the database for the queue without giving any reward
 - `/Aurions forcequeue` -> clear the database for the queue by giving the rewards
